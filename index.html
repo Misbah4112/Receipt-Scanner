@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receipt Scanner</title>
+     <script src="https://cdn.jsdelivr.net/npm/tesseract.js@v2.1.5/dist/tesseract.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+    <h2>Receipt Scanner</h2>
+    <input type="file" id ="fileInput" accept="image/*">
+    <button onclick="scanReceipt()">Scan</button>
+    <div id ="text"></div>
+    <div id ="summary"></div>
+    <canvas id = "chart"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
